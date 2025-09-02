@@ -2,11 +2,11 @@
 
 /* Test conflict */
 .button-1 {
-  @apply m-1 opacity-90 p-2 opacity-80;
+  @apply m-1 opacity-90 p-2 opacity-10;
 }
 
 /* Test incorrect class name */
 .button-2 {
   @apply p-2 size-3;
-  /* @apply m-1 unknown-class; */
+  @apply m-1 unknown-class;
 }
